@@ -1,0 +1,5 @@
+Database.SaveResult fail = (Database.SaveResult)
+    JSON.deserialize('{"success":false,"errors":[{"message":"You cannot do this...","statusCode":"FIELD_CUSTOM_VALIDATION_EXCEPTION"}]}', Database.SaveResult.class);
+        
+    Database.SaveResult success = (Database.SaveResult)
+    JSON.deserialize('{"success":true,"id":"0013000000abcde"}', Database.SaveResult.class);
